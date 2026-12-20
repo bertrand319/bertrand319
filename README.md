@@ -1,23 +1,16 @@
 # Hi, I'm Bertrand Huang
 
-Indie builder based in Shenzhen. I ship small, focused apps that help people stick to their own rules — for screen time and for trading.
+Indie developer & builder based in Shenzhen, China (`bertrand319`).
 
-## What I'm Building
+I like shipping small, focused apps end to end — full-stack and mobile — and iterating on them in the wild. Day to day that usually means TypeScript, Python/FastAPI, React, Swift/iOS, and Java/Android. Outside of code, I care a lot about personal productivity and habit systems, structured trading review workflows, and practical AI-assisted tools that save real time.
 
-### [Lvji: App Blocker & Workout](https://lvji.longtou.online/)
-iOS Screen Time app blocker that unlocks distracting apps only after you finish a quick bodyweight workout counted on-device (no video uploaded, no account required).
+*Better late than never.*
 
-- Website: https://lvji.longtou.online/
-- [App Store (US)](https://apps.apple.com/us/app/lvji-app-blocker-workout/id6822249460)
-- [X @LvjiDay](https://x.com/LvjiDay)
+## Projects
 
-### [TradingPlan by Chaiker](https://longtou.online/apps/plan/en/)
-Cross-platform trading journal and planning app to write pre-market rules, capture intraday notes, and review execution discipline after the close. Journaling and review tool only — no investment advice or stock recommendations.
+- **[Lvji](https://lvji.longtou.online/)** — iOS Screen Time app blocker powered by on-device workout counting ([Website](https://lvji.longtou.online/) · [App Store](https://apps.apple.com/us/app/lvji-app-blocker-workout/id6822249460))
+- **[TradingPlan](https://longtou.online/apps/plan/en/)** — Cross-platform trading journal for pre-market planning and post-close review ([Website](https://longtou.online/apps/plan/en/) · [App Store](https://apps.apple.com/us/app/trading-plan-plan-review/id6760321164) · [Google Play](https://play.google.com/store/apps/details?id=online.longtou.plan))
 
-- Website: https://longtou.online/apps/plan/en/
-- [App Store (US)](https://apps.apple.com/us/app/trading-plan-plan-review/id6760321164)
-- [Google Play](https://play.google.com/store/apps/details?id=online.longtou.plan)
+## Elsewhere
 
----
-
-Better late than never.
+[Medium](https://medium.com/@weigan.huang) · [Peerlist](https://peerlist.io/bertrand319)
